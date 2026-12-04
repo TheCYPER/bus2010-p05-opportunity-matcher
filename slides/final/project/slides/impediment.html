@@ -1,0 +1,31 @@
+<section id="impediment" data-transition="fade">
+<div class="head">
+<p class="eyebrow">Impediment · risk and mitigation</p>
+<h2 class="title">P05 could not read other teams’ student data</h2>
+</div>
+<table class="fields">
+<tr><th style="width:18%">Field</th><th style="width:82%">Entry</th></tr>
+<tr><td>ID</td><td>IMP-01</td></tr>
+<tr><td>Description</td><td>Team 1’s app kept its own records: other field names, 14 skill IDs against the shared 44, and OP-026 meant a different job.</td></tr>
+<tr><td>Impact</td><td>No recommendations for students created in another module; P01 and P05 could not start integration tests.</td></tr>
+<tr><td>Detected on</td><td>16 November 2026, at the first cross-team handoff</td></tr>
+<tr><td>Responsible</td><td>P01 and P05 integrators</td></tr>
+<tr><td>Resolution</td><td>The shared database as the data contract: one owner per table, a field mapping, a tested guide and one read client for the app.</td></tr>
+<tr><td>Escalation</td><td>Scrum of Scrums merge plan. The read client was due 28 Nov to 4 Dec; P05 delivered it on 23 Nov.</td></tr>
+<tr><td>Status</td><td>Resolved for P05; P03 and P06 now read the same data, and the other pages follow.</td></tr>
+<tr><td>Resolved on</td><td>23 November 2026</td></tr>
+</table>
+<p class="foot">Team 5, P05 AI Matching</p>
+<p class="pno">10</p>
+<aside>Our key impediment is the very example in the template: P05 could not read other teams’ student data.
+
+Team 1’s app kept its own records, with different field names, only 14 skill IDs instead of the shared 44, and even the same internship ID, OP-026, meaning a different job. So we could not recommend anything for students created in another module, and Team 1 and we could not start testing together. We found it at the first handover on 16 November.
+
+The fix was to treat the shared database as the data contract: every table has one owner, there is a written mapping from the old fields to the new ones, a guide whose examples we actually ran, and one read client that every page in the app uses.
+
+We raised it at the Scrum of Scrums, and the merge plan scheduled the read client for 28 November to 4 December. We delivered it on 23 November.
+
+Status: resolved for P05. Team 3’s review queue and Team 6’s skills training now read the same data, and the remaining pages follow.
+
+Retrospective, which leads to continuous improvement: since then, every database change is a numbered migration with a reason, and every open question has one owner and a date.</aside>
+</section>

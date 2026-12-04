@@ -1,0 +1,20 @@
+{
+  "v": 5,
+  "createdOnFiles": { "v": 1, "at": "2026-12-04T09:30:27Z" },
+  "lists": "css",
+  "format": { "v": 1, "shared": ["project/deck.css"] },
+  "title": "Team 5 · P05 Final Presentation",
+  "cover": "cover",
+  "order": ["cover", "charter", "roles", "vision", "tools", "stories", "sprints", "demo", "showcase", "impediment", "lessons"],
+  "sections": {
+    "s1": { "description": "Who we are and what P05 is for: charter, roles and vision.", "start": "cover" },
+    "s2": { "description": "How we built it: tools, three key user stories and the four sprints.", "start": "tools" },
+    "s3": { "description": "The MVP in the class app: the live demo and the unified component.", "start": "demo" },
+    "s4": { "description": "What got in the way, and what we take into the next project.", "start": "impediment" }
+  },
+  "faces": {
+    "bricolage-grotesque": { "family": "Bricolage Grotesque", "href": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500..700&display=swap" },
+    "figtree": { "family": "Figtree", "href": "https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap" }
+  },
+  "designSystems": []
+}

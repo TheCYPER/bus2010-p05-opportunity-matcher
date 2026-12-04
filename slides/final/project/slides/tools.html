@@ -1,0 +1,31 @@
+<section id="tools" data-transition="fade">
+<div class="head">
+<p class="eyebrow">Tools used · technology stack</p>
+<h2 class="title">What we built P05 with</h2>
+</div>
+<div class="grid3">
+<div class="card"><p class="h3">Supabase</p><p class="body">The shared database for all seven teams: one write key per team, read views, AI embeddings, and a cloud function for live AI scores.</p></div>
+<div class="card"><p class="h3">gte-small</p><p class="body">A pretrained, open sentence-embedding model. It compares the meaning of a goal with each internship. We did not train it.</p></div>
+<div class="card"><p class="h3">GitHub</p><p class="body">Our code and the prototype on GitHub Pages, and our pull requests to the class app, each reviewed before it merges.</p></div>
+<div class="card"><p class="h3">The class app</p><p class="body">TanStack Start, React and TypeScript. Every change must pass type checks, the tests and a build.</p></div>
+<div class="card"><p class="h3">Claude Code</p><p class="body">An AI coding assistant that helped us build and test the database, engine and pages. A person checked every result.</p></div>
+<div class="card"><p class="h3">Team coordination</p><p class="body">WhatsApp for the daily check-in, Microsoft Teams for calls, and a Notion board for tasks.</p></div>
+</div>
+<p class="foot">Team 5, P05 AI Matching</p>
+<p class="pno">5</p>
+<aside>The tools behind P05.
+
+Supabase is an online database service. It hosts the database all seven teams share. Each team has its own write key, so it can only change its own data, and a small cloud function calls the AI model when new text appears.
+
+The AI model is gte-small, a free, pretrained model. It turns a sentence into numbers so we can measure how close two texts are in meaning. We did not train it, and no student data was used to train anything.
+
+GitHub holds our code and our prototype website, and it is how we contributed to the class app: through pull requests that the other teams review before they are merged.
+
+The class app is built with TanStack Start, React and TypeScript, and every change has to pass type checks, the automatic tests and a build.
+
+Claude Code, an AI coding assistant, helped us build and test all of this; a person checked every result.
+
+And for coordination: WhatsApp, Microsoft Teams and a Notion board.
+
+If asked “does the AI cost money?”: the model runs inside Supabase, so there is no separate AI bill.</aside>
+</section>
