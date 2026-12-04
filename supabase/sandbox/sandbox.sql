@@ -1,6 +1,7 @@
 -- Practice records for other teams (and for the examples in docs/SUPABASE_GUIDE.md).
 -- Anything with these IDs may be reset at any time by: node scripts/sandbox.mjs reset
---   student COOP-Z001, employer EMP-999, opportunity OP-999, review REV-9999
+--   student COOP-Z001, employer EMP-999, opportunity OP-999, review REV-9999,
+--   P05 result REC-9C6C61F6 (COOP-Z001 x OP-999, rules), student question CH-Z001 and skill gap GAP-Z001 (for P06)
 insert into public.employers (employer_id, name, sector, city) values
   ('EMP-999', 'Sandbox Employer (practice, not real)', 'other', 'Abu Dhabi');
 insert into public.students (student_id, full_name, programme, year) values
@@ -19,3 +20,11 @@ insert into public.listing_reviews (review_id, opportunity_id, version, decision
   ('REV-9999', 'OP-999', 1, 'approved', 'Sandbox reviewer', 'Practice record', '2026-11-16T09:00:00Z');
 insert into public.listings (opportunity_id, approved_version, listing_status, published_at, closed_on) values
   ('OP-999', 1, 'open', '2026-11-16', null);
+insert into public.recommendations (recommendation_id, student_id, profile_version, opportunity_id, opportunity_version, method_id, status, status_reason, rank, pref_points, gaps, computed_at) values
+  ('REC-9C6C61F6', 'COOP-Z001', 1, 'OP-999', 1, 'rules-1.0.0', 'cannot_confirm', 'Cannot confirm: SQL querying (SK-SQL-01)', 1, 5,
+   '[{"skill_id":"SK-SQL-01","label":"SQL querying","requirement":"mandatory","current_source":"self_declared"},{"skill_id":"SK-PY-01","label":"Python for data analysis","requirement":"desirable","current_source":"absent"}]',
+   '2026-12-04T09:00:00Z');
+insert into public.recommendation_challenges (challenge_id, recommendation_id, raised_by, question, status) values
+  ('CH-Z001', 'REC-9C6C61F6', 'COOP-Z001', 'I listed SQL querying on my profile. Why does it not count for this job? (practice question)', 'open');
+insert into public.skill_gap_events (gap_id, recommendation_id, student_id, skill_id, opportunity_id, requirement, status) values
+  ('GAP-Z001', 'REC-9C6C61F6', 'COOP-Z001', 'SK-SQL-01', 'OP-999', 'mandatory', 'sent');
