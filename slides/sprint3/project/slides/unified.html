@@ -1,20 +1,42 @@
 <section id="unified" data-transition="fade">
 <div class="head">
 <p class="eyebrow">Showcase your MVP component · Professor’s request: “Please make your app look unified”</p>
-<h2 class="title">One look for the shared IPP app</h2>
+<h2 class="title">Every team builds in one shared app</h2>
 </div>
-<div class="ba">
-<div class="ba-col">
-<div class="pill-row"><p class="pill-gray">Before</p><p class="note">Student page as the shared app looked on 23 November</p></div>
-<img class="shot" src="/_blob/bb9e0f9414cf1f1eb6a9978c01e8a6c3" alt="Shared IPP app before: generic green banner, white sidebar, system font, student page with two opportunity cards" style="width:700px;height:438px">
+<div class="trio">
+<div class="trio-col">
+<img class="shot" src="/_blob/3ba6aa3d5fbd722dd8822698130faef0" alt="Shared IPP app, University Administrator page by P03: shared review queue reading every team’s listings from the shared database, with the common sidebar" style="width:533px;height:333px">
+<p class="note"><b>P03</b> · University Administrator</p>
 </div>
-<div class="ba-col">
-<div class="pill-row"><p class="pill-lime">After</p><p class="note">The same page with pull request #2</p></div>
-<img class="shot" src="/_blob/19a9343a46be869b4c91c8b4c50e54bf" alt="Shared IPP app after: paper background, teal banner, lime brand mark and active role, Bricolage headings, flat cards" style="width:700px;height:438px">
+<div class="trio-col">
+<img class="shot" src="/_blob/ccb41867bf6edd5d22b37c76bb2342f2" alt="Shared IPP app, Student page used by P01, P04 and P05: open opportunities, applications, profile eligibility and the Recommended tab, with the same sidebar" style="width:533px;height:333px">
+<p class="note"><b>P01, P04, P05</b> · Student</p>
+</div>
+<div class="trio-col">
+<img class="shot" src="/_blob/d7ac46428a1026d59993de50a7699b4b" alt="Shared IPP app, P05 matching coordinator page, with the same sidebar and look" style="width:533px;height:333px">
+<p class="note"><b>P05</b> · Matching coordinator</p>
 </div>
 </div>
-<p class="body">Changed through the shared design tokens: every team’s page updates at once, no module is rewritten, and all 73 tests pass.</p>
+<div class="grid4">
+<div class="card"><p class="card-title">One public repository</p><p class="body">ipp-coop-2026/ipp-coop: every team’s part merges into one codebase.</p></div>
+<div class="card"><p class="card-title">Each team owns its part</p><p class="body">An owners file maps all 7 teams to their folders; shared parts need review.</p></div>
+<div class="card"><p class="card-title">Every change is checked</p><p class="body">Pull requests only: types, tests and a build run on each. 6 merged so far.</p></div>
+<div class="card"><p class="card-title">One look, one data source</p><p class="body">One design file styles every page; one client reads the shared database.</p></div>
+</div>
 <p class="foot">Team 5, P05 Opportunity Matcher</p>
-<p class="pno">5</p>
-<aside>The professor asked every team to make the app look unified. The class has one shared app that started from Team 1’s project, and it still had the generic look the tool generated. We gave the whole app one look through its shared design tokens: the same paper background, teal and lime as our prototype, our two typefaces, flat surfaces and a small set of status colours that always come with a word. Because it is done through tokens, every team’s page changes at once and no one’s module has to be rewritten; the app’s 73 tests still pass. It is pull request number 2 on the shared repository, and number 3 adds our module to its navigation.</aside>
+<p class="pno">8</p>
+<aside>The professor asked us to make the app look unified. Our answer is that there is now only one app.
+
+The class keeps it in one public GitHub repository, called ipp-coop, and every team builds its part inside it, instead of in a separate project of its own.
+
+These three screens are three different teams’ work, in the same app. On the left, the University Administrator’s review queue, built by P03. In the middle, the student page, which P01, P04 and our team share. On the right, our matching coordinator. They have the same navigation on the left, the same look, and the same data: P03’s page even says it reads every team’s listings from the shared database.
+
+How does it stay unified when seven teams work on it? Four rules.
+One repository: every team’s part merges into the same code.
+Each team owns its part: an owners file maps each team to its own folders, and shared parts, such as the look and the navigation, need a maintainer’s review.
+Every change is checked: changes go in only through pull requests, and an automatic check runs type checks, tests and a build on each one. Six are merged so far, five of them ours.
+One look and one data source: a single design file styles every page, and a single client reads the shared database. Our team contributed both.
+
+If asked “is the look final?”: not necessarily. There is an open proposal to use Team 2’s design as the common look. Because the look lives in one shared file, whichever design the class picks changes every page at once.
+If asked “where can I see it?”: github.com/ipp-coop-2026/ipp-coop. It is public, and its README links the live app.</aside>
 </section>

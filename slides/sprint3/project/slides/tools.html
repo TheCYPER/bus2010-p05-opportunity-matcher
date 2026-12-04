@@ -18,7 +18,7 @@
 </div>
 <div class="card">
 <p class="h3">Shared IPP app</p>
-<p class="body">The common app every team merges into: TanStack Start, React, Tailwind. We restyled it and added P05 to its navigation.</p>
+<p class="body">The common app every team merges into, built with React. We restyled it and moved P05 into it.</p>
 </div>
 <div class="card">
 <p class="h3">Claude Code</p>
@@ -30,6 +30,20 @@
 </div>
 </div>
 <p class="foot">Team 5, P05 Opportunity Matcher</p>
-<p class="pno">2</p>
-<aside>Our stack this sprint. Supabase hosts the shared database for all seven teams, with one write key per team, read views, the stored AI embeddings and a small cloud function that computes AI scores live. The AI itself is gte-small, a pretrained sentence-embedding model; we did not train anything. GitHub holds our code and the live prototype, and we used it to send pull requests to the class’s shared app, which is built with TanStack Start and React. Claude Code helped us build and test all of it. [Say which chat and task board the team used.]</aside>
+<p class="pno">3</p>
+<aside>These are the tools behind it.
+
+Supabase is an online database service. It hosts the shared database for all seven teams. Each team gets its own key, so it can only change its own data. Supabase also runs a small cloud function that calls the AI model when a new student appears.
+
+The AI model is gte-small. It is a free, pretrained model: we did not train it, and no student data was used to train anything. It turns a sentence into a list of numbers, so we can measure how close two texts are in meaning.
+
+GitHub holds our code. Our prototype is published there as a website, and we contributed to the class’s shared app through pull requests, which are changes the other teams can review before they are merged.
+
+The shared app is the one product every team merges into. It is built with React. We restyled it and moved P05 into it.
+
+Claude Code, an AI coding assistant, helped us build and test everything, including these slides.
+
+[Name your team chat and task board here, for example: “We coordinated on WhatsApp and tracked tasks on a shared board.”]
+
+If asked “does the AI cost money?”: the model runs inside Supabase, so we do not pay a separate AI service.</aside>
 </section>
