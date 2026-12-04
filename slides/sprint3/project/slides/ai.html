@@ -1,0 +1,39 @@
+<section id="ai" data-transition="fade">
+<div class="head">
+<p class="eyebrow">AI in P05</p>
+<h2 class="title">Where the AI helps, and where it stops</h2>
+</div>
+<div class="ai-cols">
+<div class="ai-col">
+<p class="h3-teal">What the AI does</p>
+<div class="ai-step"><p class="step-num">1</p><div class="col" style="gap:4px"><p class="strong">Reads meaning, not keywords</p><p class="body">gte-small turns a goal and a job into 384 numbers. Close meaning gives a high similarity, from 0 to 1.</p></div></div>
+<div class="ai-step"><p class="step-num">2</p><div class="col" style="gap:4px"><p class="strong">Example: Mira</p><p class="body">Her goal is about airport turnaround data. Airport BI Developer Intern scores 0.8865 and moves up to second.</p></div></div>
+<div class="ai-step"><p class="step-num">3</p><div class="col" style="gap:4px"><p class="strong">Suggests skills from free text</p><p class="body">“airside safety awareness” is close to Aviation operations (0.83). It stays a suggestion until a person decides.</p></div></div>
+</div>
+<div class="ai-col">
+<p class="h3-teal">Guardrails</p>
+<div class="guard"><p class="tick">✓</p><p class="body">Only the rules decide who can apply. In every check, the AI changed 0 of these answers.</p></div>
+<div class="guard"><p class="tick">✓</p><p class="body">Every skill suggestion waits for the coordinator to confirm or reject it.</p></div>
+<div class="guard"><p class="tick">✓</p><p class="body">Every AI number names its model. If the model is unreachable, the fallback says “simulated”.</p></div>
+<div class="guard"><p class="tick">✓</p><p class="body">A pretrained model: nothing was trained on student data.</p></div>
+</div>
+</div>
+<div class="band">
+<p class="band-num">92.9% vs 89.3%</p>
+<p class="band-text">Pairs in the right interest order against our 30 provisional labels, AI vs rules. Too small a gap to call the AI better: we need a real coordinator’s labels.</p>
+</div>
+<p class="foot">Team 5, P05 Opportunity Matcher</p>
+<p class="pno">5</p>
+<aside>P05 is the AI-assisted matching project, so here is exactly what the AI does and where it stops.
+
+What it does. The model is called gte-small. It turns a piece of text, like a student’s goal or a job description, into a list of 384 numbers. Texts with a similar meaning get similar numbers, so we can measure how close they are on a scale from 0 to 1. This is meaning, not keywords: “cut aircraft turnaround time” matches an airport analytics job even if the words differ.
+
+Example: Mira’s goal is about airport ground operations data. The Airport BI Developer internship scores 0.8865, which is high, so it moves up to second in her list. The model also reads skills students type in their own words. “Airside safety awareness” is close to Aviation operations, but it is only shown as a suggestion until the coordinator confirms it.
+
+Where it stops. Only the rules decide who can apply; in every check we ran, the AI changed none of those answers. Every suggestion waits for a person. Every AI number says which model produced it, and if the model cannot be reached, the page says the score is simulated. And we did not train anything on student data.
+
+Honest result: against 30 labels we wrote ourselves, the AI put 92.9% of pairs in the right order and the rules 89.3%. That is about one and a half pairs, too small to claim the AI is better. We need a real coordinator’s judgement to know.
+
+If asked “what does 0.8865 mean?”: most student–job pairs score about 0.81, so anything above 0.82 starts to count, and 0.90 counts in full.
+If asked “where does the AI fail?”: “customer journey mapping” is wrongly suggested as Healthcare operations. Because a person must confirm suggestions, the coordinator simply rejects it.</aside>
+</section>

@@ -1,0 +1,41 @@
+<section id="overview" data-transition="fade">
+<div class="head">
+<p class="eyebrow">The big picture</p>
+<h2 class="title">What P05 does, in one picture</h2>
+</div>
+<div class="flow">
+<div class="flow-col">
+<p class="flow-label">Other teams write the data</p>
+<div class="flow-card"><p class="flow-name">Profiles · P01</p><p class="body">392 students: goals, skills, dates</p></div>
+<div class="flow-card"><p class="flow-name">Jobs · P02 and P03</p><p class="body">209 published internships</p></div>
+<div class="flow-card"><p class="flow-name">Skill reviews · P06</p><p class="body">Which skills have been verified</p></div>
+</div>
+<div class="arrow-col"><x-shape kind="arrow-right" style="width:48px;height:40px;background:#1F4F59"></x-shape></div>
+<div class="flow-hub">
+<p class="hub-title">The shared database</p>
+<p class="hub-text">Team 5 hosts it. Each team writes only its own tables, with its own key; a change is a new version.</p>
+<div class="hub-step"><p class="hub-step-title">1 · Rules: can the student apply?</p><p class="hub-text">Required skills, dates and work style give one of three answers: Can apply, One thing to do, Not now.</p></div>
+<div class="hub-step"><p class="hub-step-title">2 · AI: which fits best?</p><p class="hub-text">gte-small compares the meaning of the student’s goal with each job. It reorders; it never changes step 1.</p></div>
+</div>
+<div class="arrow-col"><x-shape kind="arrow-right" style="width:48px;height:40px;background:#1F4F59"></x-shape></div>
+<div class="flow-col">
+<p class="flow-label">Who uses the result</p>
+<div class="flow-card"><p class="flow-name">Student</p><p class="body">A Top 3 with plain reasons, and the one thing to do</p></div>
+<div class="flow-card"><p class="flow-name">Coordinator</p><p class="body">Checks any result and answers students’ questions</p></div>
+<div class="flow-card"><p class="flow-name">Skills training · P06</p><p class="body">Receives the skills students still need: 421 so far</p></div>
+</div>
+</div>
+<p class="foot">Team 5, P05 Opportunity Matcher</p>
+<p class="pno">2</p>
+<aside>Before the details, here is the whole system in one picture.
+
+On the left, other teams create the data. Team 1 saves student profiles: goals, skills and available dates. The employer and review teams publish internships. The skills-training team records which skills have been checked and verified.
+
+All of it goes into one shared database, which our team hosts. Each team can only write its own tables, with its own key, and nothing is ever deleted: a change is saved as a new version, so we can always see what a result was based on.
+
+In the middle is our part, P05 matching, in two steps. Step one is rules. For each internship we check the required skills, the dates and the work style, and the answer is one of three: Can apply, One thing to do, or Not now. Step two is AI. The AI model reads the meaning of the student’s goal and of each job, and puts the closest ones first. The AI can change the order, but it can never change the answer from step one.
+
+On the right are the people who use the result. The student sees a top three with plain reasons. The coordinator at the co-op office can check any result and answer questions. And skills training receives the skills students still need: 421 so far.
+
+If asked “why rules first?”: whether a student can apply must be a fact, not a model’s guess. The AI only helps with preference.</aside>
+</section>
